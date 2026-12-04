@@ -49,7 +49,7 @@ La inteligencia artificial fue utilizada como herramienta de apoyo al aprendizaj
 
 ## Publicación
 
-El enlace de publicación en Vercel se agregará cuando el sitio esté publicado.
+(https://portafolio-habilidades-digitales.vercel.app/)
 
 ## Licencia
 
